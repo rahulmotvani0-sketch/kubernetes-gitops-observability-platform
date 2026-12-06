@@ -246,6 +246,6 @@ Every alert links directly to actionable remediation procedures in [docs/SRE_RUN
 **Rahul Motvani**  
 DevOps & DevSecOps Engineer · SRE  
 - **Portfolio:** [rahul.techiking.com](https://rahul.techiking.com)
-- **LinkedIn:** [linkedin.com/in/rahul-motvani-720b8b18a](https://www.linkedin.com/in/rahul-motvani-720b8b18a/)
+- **LinkedIn:** [linkedin.com/in/rahulmotvani](https://www.linkedin.com/in/rahulmotvani/)
 - **GitHub:** [github.com/rahulmotvani0-sketch](https://github.com/rahulmotvani0-sketch)
 - **Email:** [rahulmotvani8@gmail.com](mailto:rahulmotvani8@gmail.com)
